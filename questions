@@ -1,0 +1,3 @@
+Q1. create a parent componbent that defines two variables name and age pass these data to a child component using props and display these in a child component
+
+Q2. fetch data from api https://jsonplaceholder.typicode.com/users display the following details for each users (username , email)
